@@ -40,6 +40,15 @@ layout: default
   <h2>Projects</h2>
   <ul class="projects">
     <li>
+      <strong>Process Reward-Guided ToT-MCTS for Mathematical Reasoning</strong>
+      <span class="meta">CSCE 642</span>
+      <p>A Tree-of-Thought reasoning framework guided by MCTS with intermediate process rewards
+      (self-critic verification and normalized log-likelihood), with no gradient updates on the LLM at
+      inference. A frozen 4-bit DeepSeek-R1-Distill-Qwen-1.5B reaches 68% on a GSM8K subset versus 63%
+      for terminal-reward-only baselines, while running under 1&nbsp;GB of VRAM.
+      [<a href="{{ '/assets/project-files/CSCE642%20Final%20Project.pdf' | relative_url }}">report</a>]</p>
+    </li>
+    <li>
       <strong>Drifting for Reinforcement Learning</strong>
       <span class="meta">CSCE 753</span>
       <p>Adapted Drifting Models &mdash; a generative-modeling paradigm in which the generator&rsquo;s
@@ -49,15 +58,6 @@ layout: default
       natively single-step at inference while retaining the multimodality of K-step diffusion/flow-matching
       policies. Evaluated on six MuJoCo tasks and OGBench&rsquo;s antmaze.
       [<a href="{{ '/assets/project-files/CSCE%20753%20Final%20Report.pdf' | relative_url }}">report</a>]</p>
-    </li>
-    <li>
-      <strong>Process Reward-Guided ToT-MCTS for Mathematical Reasoning</strong>
-      <span class="meta">CSCE 642</span>
-      <p>A Tree-of-Thought reasoning framework guided by MCTS with intermediate process rewards
-      (self-critic verification and normalized log-likelihood), with no gradient updates on the LLM at
-      inference. A frozen 4-bit DeepSeek-R1-Distill-Qwen-1.5B reaches 68% on a GSM8K subset versus 63%
-      for terminal-reward-only baselines, while running under 1&nbsp;GB of VRAM.
-      [<a href="{{ '/assets/project-files/CSCE642%20Final%20Project.pdf' | relative_url }}">report</a>]</p>
     </li>
     <li>
       <strong>PhysicsPDEAgent: Agentic AI for PDE Solver Generation</strong>
